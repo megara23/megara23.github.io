@@ -11,9 +11,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Bioinformatics and Computational Biology, UNC Chapel Hill, 2026
+* M.S. in Computational Biology, Carnegie Mellon University, 2019
+* B.S. in Biology (minor in Bioinformatics), Eastern Connecticut State University, 2017
 
 Work experience
 ======
